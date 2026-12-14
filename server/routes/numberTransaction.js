@@ -4,7 +4,7 @@ import jwt from "jsonwebtoken";
 import NumberUser from "../models/NumberUser.js";
 import NumberTransactionSession from "../models/NumberTransactionSession.js";
 import verifySdkApiKey from "../middleware/verifySdkApiKey.js";
-import { transactionFingerprint } from "../utils/sdkChallenge.js"; // reuse existing helper
+import { transactionFingerprint } from "../Utils/sdkChallenge.js"; // reuse existing helper
 
 const router = express.Router();
 const SESSION_TTL_MS = 10 * 60 * 1000;

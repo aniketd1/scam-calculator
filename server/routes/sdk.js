@@ -12,7 +12,7 @@ import {
   buildWordGrid,
   recipientMarkers,
   transactionFingerprint,
-} from "../utils/sdkChallenge.js";
+} from "../Utils/sdkChallenge.js";
 
 const router = express.Router();
 const SESSION_TTL_MS = 10 * 60 * 1000;
